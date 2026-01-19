@@ -3,7 +3,7 @@
 An autonomous AI agent that pays users in Solana (SOL) for submitting valuable educational resources on crypto and blockchain topics.
 
 **Website:** [teach2earn.app](https://teach2earn.app)  
-**X Community:** [Teach2Earn](https://x.com/i/communities/2012931991193477162/)
+**X Community:** [Teach2Earn](https://x.com/i/communities/2013394710388449386/)
 
 ## Overview
 
@@ -204,7 +204,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 ## Links
 
 - **Website**: [teach2earn.app](https://teach2earn.app)
-- **X Community**: [Teach2Earn Community](https://x.com/i/communities/2012931991193477162/)
+- **X Community**: [Teach2Earn Community](https://x.com/i/communities/2013394710388449386/)
 - **GitHub**: [github.com/Teach2Earn/Teach2Earn](https://github.com/Teach2Earn/Teach2Earn)
 
 ---
